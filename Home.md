@@ -1,6 +1,4 @@
 <br />
-<h1 align="center">
-Discord-UI
-</h1>
+<h1 align="center">Welcome</h1>
 
 Welcome to the discord-ui wiki!
